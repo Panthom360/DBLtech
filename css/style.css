@@ -98,10 +98,7 @@ a:hover { color: var(--navy-800); }
   border-bottom: 1px solid var(--gray-200);
   transition: box-shadow 0.3s ease;
 }
-@supports (animation-timeline: scroll()) {
-  .site-header { animation: headerShadow linear both; animation-timeline: scroll(); animation-range: 0 80px; }
-}
-@keyframes headerShadow { to { box-shadow: 0 6px 24px rgba(15, 31, 61, 0.12); } }
+.site-header { box-shadow: 0 4px 18px rgba(15, 31, 61, 0.06); }
 .header-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 
 .logo { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; }
@@ -309,14 +306,6 @@ a:hover { color: var(--navy-800); }
 .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
 .stat { text-align: center; padding: 1.5rem 1rem; border-radius: var(--radius); background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); }
 .stat-num { font-family: var(--font-head); font-size: clamp(2rem, 4vw, 2.7rem); font-weight: 700; color: var(--white); line-height: 1; }
-/* CSS-only animated counter using a registered integer property */
-@property --n { syntax: "<integer>"; initial-value: 0; inherits: false; }
-.count { counter-reset: n var(--n); animation: countUp 2s ease-out forwards; }
-.count::after { content: counter(n) attr(data-suffix); }
-@keyframes countUp { to { --n: var(--to); } }
-@supports (animation-timeline: view()) {
-  .count { animation: countUp linear both; animation-timeline: view(); animation-range: entry 20% cover 45%; }
-}
 .stat-label { color: #cbd5e1; font-size: 0.95rem; margin-top: 0.5rem; }
 
 /* ---------- 10. Process steps ---------- */
@@ -534,28 +523,19 @@ td .fa-xmark { color: #9ca3af; }
   box-shadow: var(--shadow-lg); display: grid; place-items: center; text-decoration: none;
   transition: background 0.3s ease;
 }
-@supports (animation-timeline: scroll()) {
-  .back-to-top { animation: showTop linear both; animation-timeline: scroll(); animation-range: 0 500px; }
-}
-@keyframes showTop { from { opacity: 0; visibility: hidden; transform: translateY(14px); } to { opacity: 1; visibility: visible; transform: none; } }
 .back-to-top:hover { color: var(--white); }
 .back-to-top:hover { background: var(--navy-800); }
 
 /* ---------- 20. Scroll reveal ---------- */
-/* Fade-up as sections scroll into view (CSS scroll-driven animation; content stays visible in older browsers) */
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .reveal { animation: revealUp linear both; animation-timeline: view(); animation-range: entry 0% entry 35%; }
-  }
-}
-@keyframes revealUp { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+/* Gentle fade-in for page content when it loads */
+.reveal { animation: fadeIn 0.6s ease-out both; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
-  /* Without motion: show slide 1 instead of auto-play, and the final counter values */
+  /* Without motion: show slide 1 instead of auto-play */
   #hs-auto:checked ~ .slides .slide-1 { opacity: 1; visibility: visible; }
-  .count { counter-reset: n var(--to); }
 }
 
 /* ---------- 21. Responsive: laptop & tablet ---------- */
