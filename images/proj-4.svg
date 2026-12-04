@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="School portal project">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#115e59"/><stop offset="1" stop-color="#0f1f3d"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".06"/></pattern>
+  
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/><rect width="800" height="500" fill="url(#grid)"/>
+<line x1="625" y1="56" x2="479" y2="287" stroke="#22d3ee" stroke-opacity=".15" stroke-width="2"/><line x1="625" y1="56" x2="631" y2="47" stroke="#22d3ee" stroke-opacity=".15" stroke-width="2"/><line x1="479" y1="287" x2="631" y2="47" stroke="#22d3ee" stroke-opacity=".15" stroke-width="2"/><line x1="479" y1="287" x2="251" y2="276" stroke="#22d3ee" stroke-opacity=".15" stroke-width="2"/><line x1="631" y1="47" x2="251" y2="276" stroke="#22d3ee" stroke-opacity=".15" stroke-width="2"/><line x1="631" y1="47" x2="543" y2="182" stroke="#22d3ee" stroke-opacity=".15" stroke-width="2"/><line x1="251" y1="276" x2="543" y2="182" stroke="#22d3ee" stroke-opacity=".15" stroke-width="2"/><line x1="251" y1="276" x2="709" y2="455" stroke="#22d3ee" stroke-opacity=".15" stroke-width="2"/><line x1="543" y1="182" x2="709" y2="455" stroke="#22d3ee" stroke-opacity=".15" stroke-width="2"/><line x1="543" y1="182" x2="204" y2="57" stroke="#22d3ee" stroke-opacity=".15" stroke-width="2"/><line x1="709" y1="455" x2="204" y2="57" stroke="#22d3ee" stroke-opacity=".15" stroke-width="2"/><line x1="709" y1="455" x2="573" y2="290" stroke="#22d3ee" stroke-opacity=".15" stroke-width="2"/><line x1="204" y1="57" x2="573" y2="290" stroke="#22d3ee" stroke-opacity=".15" stroke-width="2"/><line x1="204" y1="57" x2="375" y2="78" stroke="#22d3ee" stroke-opacity=".15" stroke-width="2"/><line x1="573" y1="290" x2="375" y2="78" stroke="#22d3ee" stroke-opacity=".15" stroke-width="2"/><line x1="573" y1="290" x2="295" y2="421" stroke="#22d3ee" stroke-opacity=".15" stroke-width="2"/><line x1="375" y1="78" x2="295" y2="421" stroke="#22d3ee" stroke-opacity=".15" stroke-width="2"/><circle cx="625" cy="56" r="4" fill="#22d3ee" fill-opacity=".5"/><circle cx="479" cy="287" r="4" fill="#22d3ee" fill-opacity=".5"/><circle cx="631" cy="47" r="4" fill="#22d3ee" fill-opacity=".5"/><circle cx="251" cy="276" r="4" fill="#22d3ee" fill-opacity=".5"/><circle cx="543" cy="182" r="4" fill="#22d3ee" fill-opacity=".5"/><circle cx="709" cy="455" r="4" fill="#22d3ee" fill-opacity=".5"/><circle cx="204" cy="57" r="4" fill="#22d3ee" fill-opacity=".5"/><circle cx="573" cy="290" r="4" fill="#22d3ee" fill-opacity=".5"/><circle cx="375" cy="78" r="4" fill="#22d3ee" fill-opacity=".5"/><circle cx="295" cy="421" r="4" fill="#22d3ee" fill-opacity=".5"/>
+<g transform="translate(190 90) scale(1.0)">
+  <rect x="0" y="0" width="420" height="260" rx="14" fill="#0f172a" stroke="#334155" stroke-width="4"/>
+  <rect x="16" y="16" width="388" height="228" rx="6" fill="#111c33"/>
+  <rect x="16" y="16" width="388" height="28" fill="#1e293b"/>
+  <circle cx="34" cy="30" r="5" fill="#f87171"/><circle cx="52" cy="30" r="5" fill="#fbbf24"/><circle cx="70" cy="30" r="5" fill="#34d399"/>
+  <rect x="36" y="64" width="120" height="10" rx="5" fill="#22d3ee"/>
+  <rect x="36" y="86" width="200" height="8" rx="4" fill="#60a5fa"/>
+  <rect x="56" y="104" width="160" height="8" rx="4" fill="#a78bfa"/>
+  <rect x="56" y="122" width="220" height="8" rx="4" fill="#60a5fa" opacity=".7"/>
+  <rect x="76" y="140" width="130" height="8" rx="4" fill="#f472b6" opacity=".8"/>
+  <rect x="56" y="158" width="180" height="8" rx="4" fill="#60a5fa"/>
+  <rect x="36" y="176" width="90" height="8" rx="4" fill="#22d3ee"/>
+  <rect x="290" y="64" width="96" height="150" rx="8" fill="#1d4ed8" opacity=".35"/>
+  <rect x="302" y="80" width="72" height="44" rx="6" fill="#22d3ee" opacity=".7"/>
+  <rect x="302" y="134" width="72" height="8" rx="4" fill="#fff" opacity=".6"/>
+  <rect x="302" y="150" width="50" height="8" rx="4" fill="#fff" opacity=".4"/>
+  <path d="M-40 268h500l-30 22H-10z" fill="#334155"/>
+</g>
+</svg>
